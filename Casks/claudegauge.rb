@@ -1,6 +1,6 @@
 cask "claudegauge" do
-  version "1.0.3"
-  sha256 "9a9fa7499c0072a40ed84c92d2a113b27f8582b93ddcef6f3939027c9c484e6b"
+  version "1.0.4"
+  sha256 "0091f3dccf7cbca05a5acdc9a8850fcd3f87c39549923c5ee5707f954bf36148"
 
   url "https://github.com/0yaizu/claudegauge/releases/download/v#{version}/ClaudeGauge-v#{version}.zip"
   name "ClaudeGauge"
